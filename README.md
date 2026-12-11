@@ -1,3 +1,22 @@
-e0c90a010a781625341c372cdc29fce54b53f5bee90449b8828ca37ecb0a974dc705aaccdb9ba217gh repo create capafy-video-agent --public --add-readme --gitignore Python --license mit# capafy-video-agente0c90a010...dc705aaccdb9ba217gh repo create ...
-a71eb6d7e7911010e809fdabffc08879fbb88ef5
-README.md
+# Capafy Video Agent
+
+مشروع لإعداد وكيل ينشئ مقاطع فيديو من وصف نصي.
+
+## حالة المشروع
+
+هذا المستودع لا يحتوي حاليًا إلا على ملف README. كود الوكيل وملفات تشغيله لم تُضف بعد، لذلك لا يمكن تشغيله أو إنشاء فيديو منه الآن.
+
+## الملفات المخطط إضافتها
+
+- `agent.py` — كود الوكيل.
+- `requirements.txt` — المكتبات المطلوبة.
+- `.env.example` — نموذج لإعداد مفتاح API.
+- `.gitignore` — لمنع رفع الملفات السرية والمؤقتة.
+
+## تنبيه أمني
+
+لا تضع مفتاح API في هذا الملف أو في أي ملف ترفعه إلى GitHub. أضفه لاحقًا إلى ملف `.env` محلي على جهازك.
+
+## الترخيص
+
+لم يُحدّد ترخيص للمشروع بعد.
