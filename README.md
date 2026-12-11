@@ -1,1 +1,1 @@
-# capafy-video-agent
+gh repo create capafy-video-agent --public --add-readme --gitignore Python --license mit# capafy-video-agent
